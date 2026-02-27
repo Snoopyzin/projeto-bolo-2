@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Doce Nobre - Bolos artesanais, cupcakes, macarons e doces gourmet em El Sobrante, California. Ingredientes selecionados e atendimento personalizado. 15% de desconto na primeira compra!">
+    <meta name="keywords" content="doceria, bolos artesanais, cupcakes, macarons, brigadeiros gourmet, doces, El Sobrante, California, doces personalizados, sobremesas">
+    <meta name="author" content="Doce Nobre">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Portuguese, English, Spanish">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://docenobre.com/">
+    <meta property="og:title" content="Doce Nobre - Bolos Artesanais e Doces Gourmet">
+    <meta property="og:description" content="Doces artesanais de qualidade superior. Bolos personalizados, cupcakes, macarons e brigadeiros gourmet. El Sobrante, California.">
+    <meta property="og:image" content="https://docenobre.com/public/img/hero.webp">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://docenobre.com/">
+    <meta name="twitter:title" content="Doce Nobre - Bolos Artesanais e Doces Gourmet">
+    <meta name="twitter:description" content="Doces artesanais de qualidade superior. Bolos personalizados, cupcakes, macarons e brigadeiros gourmet.">
+    <meta name="twitter:image" content="https://docenobre.com/public/img/hero.webp">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="public/img/logo principal.jpeg">
+    <link rel="apple-touch-icon" href="public/img/logo principal.jpeg">
+    
+    <!-- Structured Data / Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Doce Nobre",
+        "image": "https://docenobre.com/public/img/logo principal.jpeg",
+        "description": "Doceria especializada em bolos artesanais, cupcakes, macarons e doces gourmet.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "El Sobrante",
+            "addressRegion": "CA",
+            "addressCountry": "US"
+        },
+        "telephone": "+15308068154",
+        "priceRange": "$$",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ],
+            "opens": "08:00",
+            "closes": "18:00"
+        },
+        "servesCuisine": "Bakery, Desserts",
+        "acceptsReservations": "True"
+    }
+    </script>
+    
+    <title>Doce Nobre - Bolos Artesanais e Doces Gourmet | El Sobrante, CA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <div class="navbar-logo">
+                    <img src="public/img/logo principal.jpeg" alt="Doce Nobre Logo">
+                </div>
+                <div class="navbar-title">
+                    <h1>Doce Nobre</h1>
+                    <p>Bolos Artesanais</p>
+                </div>
+            </div>
+            <nav class="navbar-menu">
+                <a href="#hero" class="nav-link" data-i18n="nav-home">INÍCIO</a>
+                <a href="#menu" class="nav-link" data-i18n="nav-products">PRODUTOS</a>
+                <a href="#about" class="nav-link" data-i18n="nav-about">SOBRE</a>
+                <a href="#contato" class="nav-link" data-i18n="nav-contact">CONTATO</a>
+            </nav>
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="pt-BR" title="Português">
+                    <span class="flag">🇧🇷</span>
+                    <span class="lang-text">PT</span>
+                </button>
+                <button class="lang-btn" data-lang="en" title="English">
+                    <span class="flag">🇺🇸</span>
+                    <span class="lang-text">EN</span>
+                </button>
+                <button class="lang-btn" data-lang="es" title="Español">
+                    <span class="flag">🇪🇸</span>
+                    <span class="lang-text">ES</span>
+                </button>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="hero" data-aos="fade-up" data-aos-duration="1000">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <article class="hero-grid">
+                <div class="hero-text">
+                    <h1 data-aos="fade-down" data-aos-delay="200" data-i18n="hero-title">
+                        Os melhores momentos são feitos de doces e carinho!
+                    </h1>
+                    <p data-aos="fade-up" data-aos-delay="400" data-i18n="hero-subtitle">
+                        Nossa paixão é criar doces artesanais de qualidade superior. Cada bolo é feito com ingredientes selecionados e muito carinho, garantindo sabor incomparável para tornar sua ocasião especial ainda mais doce.
+                    </p>
+                    <a href="https://wa.me/15308068154?text=Olá, gostaria de saber mais sobre os produtos da Doce Nobre" 
+                       target="_blank" 
+                       rel="noreferrer nofollow"
+                       class="cta-button"
+                       data-aos="zoom-in"
+                       data-aos-delay="600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+                        </svg>
+                        <span data-i18n="hero-cta">Peça pelo delivery</span>
+                    </a>
+                    <div class="hero-discount" data-aos="fade-up" data-aos-delay="800">
+                        <p>
+                            <strong class="discount-badge">15%</strong>
+                            <span data-i18n="hero-discount">de desconto na primeira encomenda.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1200">
+                    <img src="public/img/hero.webp" alt="Foto da Loja" loading="eager">
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" data-aos="fade-up">
+        <div class="container about-grid">
+            <div class="about-images" data-aos="fade-right">
+                <div class="about-main-image">
+                    <img id="mainImage" src="public/img/about.webp" alt="About Image" loading="lazy">
+                </div>
+                <div class="about-thumbnails">
+                    <div class="thumbnail active" data-image="public/img/about.webp">
+                        <img src="public/img/about.webp" alt="Imagem 1" loading="lazy">
+                    </div>
+                    <div class="thumbnail" data-image="public/img/about2.jpg">
+                        <img src="public/img/about2.jpg" alt="Imagem 2" loading="lazy">
+                    </div>
+                    <div class="thumbnail" data-image="public/img/about3.webp">
+                        <img src="public/img/about3.webp" alt="Imagem 3" loading="lazy">
+                    </div>
+                    <div class="thumbnail" data-image="public/img/about4.webp">
+                        <img src="public/img/about4.webp" alt="Imagem 4" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content" data-aos="fade-up">
+                <h1 data-i18n="about-title">Sobre</h1>
+                <p data-i18n="about-desc">
+                    A Doce Nobre é especializada em bolos artesanais de alta qualidade. Localizada em El Sobrante, Califórnia, oferecemos uma experiência única e inesquecível, combinando sabores deliciosos, beleza e atendimento excepcional. Transformamos seus momentos especiais em memórias doces e encantadoras.
+                </p>
+                <ul class="about-list">
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="#F5A9B8">
+                            <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                        </svg>
+                        <span data-i18n="about-item1">Bolos artesanais de qualidade superior</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="#F5A9B8">
+                            <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                        </svg>
+                        <span data-i18n="about-item2">Localizada em El Sobrante, California</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="#F5A9B8">
+                            <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                        </svg>
+                        <span data-i18n="about-item3">Ingredientes selecionados e muito carinho</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="#F5A9B8">
+                            <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                        </svg>
+                        <span data-i18n="about-item4">Atendimento excepcional e personalizado</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="#F5A9B8">
+                            <path d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.267.267 0 0 1 .02-.022z"/>
+                        </svg>
+                        <span data-i18n="about-item5">Sabor incomparável em cada detalhe</span>
+                    </li>
+                </ul>
+                <section class="about-actions" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://wa.me/15308068154?text=Olá, gostaria de saber mais sobre os produtos da Doce Nobre" 
+                       target="_blank" 
+                       rel="noreferrer nofollow"
+                       class="cta-button"
+                       data-aos="zoom-in"
+                       data-aos-delay="600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+                        </svg>
+                        <span>Peça pelo delivery</span>
+                    </a>
+                    <a href="https://www.google.com/maps/place/El+Sobrante,+CA" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="location-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+                        </svg>
+                        <p>El Sobrante, California</p>
+                    </a>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Menu Section -->
+    <section class="services" id="menu">
+        <div class="container">
+            <h1 data-i18n="menu-title">Nosso Cardápio</h1>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev" aria-label="Anterior">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                        <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+                    </svg>
+                </button>
+                <div class="carousel services-carousel">
+                    <!-- Cupcakes -->
+                    <article class="service-card">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <span class="service-icon">🍰</span>
+                                <div>
+                                    <h2 data-i18n="cupcake-title">Cupcakes</h2>
+                                    <p class="service-description" data-i18n="cupcake-desc">Deliciosos cupcakes em diversos sabores, decorados com cobertura cremosa.</p>
+                                    <p class="service-price" data-i18n="cupcake-price">R$ 10,00 cada</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-footer">
+                            <div class="service-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span data-i18n="cupcake-time">Fresco do dia</span>
+                            </div>
+                            <a href="https://wa.me/15308068154?text=Quais sabores de cupcake?" 
+                               target="_blank" 
+                               class="service-btn" data-i18n="cupcake-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <!-- Macarons -->
+                    <article class="service-card">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <span class="service-icon">🎨</span>
+                                <div>
+                                    <h2 data-i18n="macarons-title">Macarons</h2>
+                                    <p class="service-description" data-i18n="macarons-desc">Tradicionais macarons franceses em cores e sabores variados.</p>
+                                    <p class="service-price" data-i18n="macarons-price">R$ 5,00 cada</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-footer">
+                            <div class="service-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span data-i18n="macarons-time">Feito diariamente</span>
+                            </div>
+                            <a href="https://wa.me/15308068154?text=Quais sabores de macarons?" 
+                               target="_blank" 
+                               class="service-btn" data-i18n="macarons-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <!-- Tortas e Bolos -->
+                    <article class="service-card">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <span class="service-icon">🎂</span>
+                                <div>
+                                    <h2 data-i18n="cakes-title">Tortas e Bolos</h2>
+                                    <p class="service-description" data-i18n="cakes-desc">Tortas e bolos artesanais perfeitos para qualquer ocasião.</p>
+                                    <p class="service-price" data-i18n="cakes-price">A partir de R$ 80,00</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-footer">
+                            <div class="service-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span data-i18n="cakes-time">Sob encomenda</span>
+                            </div>
+                            <a href="https://wa.me/15308068154?text=Quais opções de tortas e bolos?" 
+                               target="_blank" 
+                               class="service-btn" data-i18n="cakes-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <!-- Brigadeiros Gourmet -->
+                    <article class="service-card">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <span class="service-icon">🔥</span>
+                                <div>
+                                    <h2 data-i18n="brigadeiro-title">Brigadeiros Gourmet</h2>
+                                    <p class="service-description" data-i18n="brigadeiro-desc">Brigadeiros feitos com chocolate belga e ingredientes premium.</p>
+                                    <p class="service-price" data-i18n="brigadeiro-price">R$ 3,50 cada</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-footer">
+                            <div class="service-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span data-i18n="brigadeiro-time">Fresco do dia</span>
+                            </div>
+                            <a href="https://wa.me/15308068154?text=Quais sabores de brigadeiros?" 
+                               target="_blank" 
+                               class="service-btn" data-i18n="brigadeiro-btn">Ver mais</a>
+                        </div>
+                    </article>
+
+                    <!-- Sobremesas Geladas -->
+                    <article class="service-card">
+                        <div class="service-content">
+                            <div class="service-header">
+                                <span class="service-icon">❄️</span>
+                                <div>
+                                    <h2 data-i18n="desserts-title">Sobremesas Geladas</h2>
+                                    <p class="service-description" data-i18n="desserts-desc">Mousses, pavês e outras sobremesas geladas deliciosas.</p>
+                                    <p class="service-price" data-i18n="desserts-price">R$ 15,00 cada</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-footer">
+                            <div class="service-duration">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span data-i18n="desserts-time">Pronto para servir</span>
+                            </div>
+                            <a href="https://wa.me/15308068154?text=Quais sobremesas geladas?" 
+                               target="_blank" 
+                               class="service-btn" data-i18n="desserts-btn">Ver mais</a>
+                        </div>
+                    </article>
+                </div>
+                <button class="carousel-btn next" aria-label="Próximo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                        <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h1 data-i18n="testimonials-title">Alguns dos nossos clientes</h1>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev testimonials-prev" aria-label="Anterior">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                        <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+                    </svg>
+                </button>
+                <div class="carousel testimonials-carousel">
+                    <!-- Testimonial 1 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>João Silva</h2>
+                                    <p class="testimonial-feedback">Os doces são maravilhosos! Adorei a apresentação e o sabor incrível.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>02/02/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 2 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>Maria Oliveira</h2>
+                                    <p class="testimonial-feedback">Ótima variedade de doces, mas senti falta de opções veganas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>01/02/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 3 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>Carlos Almeida</h2>
+                                    <p class="testimonial-feedback">A melhor doceria que já conheci! Atendimento e qualidade impecáveis.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>28/01/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 4 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>Ana Clara</h2>
+                                    <p class="testimonial-feedback">Os cupcakes são deliciosos, mas achei os preços um pouco altos.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>20/01/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 5 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>Pedro Henrique</h2>
+                                    <p class="testimonial-feedback">A decoração da loja é linda, mas a espera foi um pouco longa.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>15/01/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 6 -->
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-header">
+                                <div class="testimonial-avatar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                                        <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2>Juliana Santos</h2>
+                                    <p class="testimonial-feedback">Tudo perfeito! Doces deliciosos, atendimento rápido e ótimo ambiente.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-footer">
+                            <div class="testimonial-date">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                    <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                                    <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+                                </svg>
+                                <span>10/01/2025</span>
+                            </div>
+                            <div class="testimonial-stars">
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                                <span class="star filled">★</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <button class="carousel-btn next testimonials-next" aria-label="Próximo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                        <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h1 data-i18n="gallery-title">Galeria</h1>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery.webp" alt="Ótimo ambiente" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item1">Ótimo ambiente</h2>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery2.webp" alt="Doces deliciosos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item2">Doces deliciosos</h2>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery3.webp" alt="Bolos artísticos" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item3">Bolos artísticos</h2>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery4.webp" alt="Variedade de doces" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item4">Variedade de doces</h2>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery5.webp" alt="Café da manhã" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item5">Café da manhã</h2>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="flip-left" data-aos-duration="2000">
+                    <img src="public/img/gallery6.webp" alt="Sabores incríveis" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h2 data-i18n="gallery-item6">Sabores incríveis</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h2>Doce Nobre</h2>
+                <p data-i18n="footer-subtitle">Deliciando sua vida com doces e carinho.</p>
+                <a href="https://wa.me/15308068154?text=Olá, gostaria de saber mais sobre os produtos da Doce Nobre" 
+                   target="_blank" 
+                   rel="noreferrer nofollow"
+                   class="cta-button footer-cta">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+                    </svg>
+                        <span data-i18n="footer-cta">Peça pelo delivery</span>
+                    </a>
+            </div>
+
+            <div class="footer-section">
+                <h2 data-i18n="footer-contact">Contato</h2>
+                <p>El Sobrante, California</p>
+                <p>United States</p>
+                <p>Tel: +1 (530) 806-8154</p>
+                <p>Email: contato@docenobre.com</p>
+            </div>
+
+            <div class="footer-section footer-social">
+                <h2 data-i18n="footer-social">Redes Sociais</h2>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/docenobre/" target="_blank" rel="noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-rights">© 2026 Doce Nobre. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
